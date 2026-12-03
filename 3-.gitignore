@@ -1,0 +1,6 @@
+/target
+/tests-crate/target
+/demo/node_modules
+deployer.json
+*.json.key
+target/deploy/*-keypair.json
