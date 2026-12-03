@@ -1,0 +1,1 @@
+Run `node demo.mjs` with `PAYER=/path/to/funded-devnet-keypair.json` (about 1 devnet SOL). It creates fresh owner and agent keys, funds them from the payer, and runs the full flow on devnet. `demo-run.log` is one real run.
