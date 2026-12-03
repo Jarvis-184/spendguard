@@ -1,0 +1,31 @@
+program Fb9GippKAasnejwHw1rL4XDKTGweRJijGGeHzT67amkJ 
+owner 99Jt9Lp6Bov9XT1G18MwYhJ4LiNMn7s5fKVvZhP8yKDU 
+agent A J3p9aWmEfkKK6qMJEiqMQfBL2H155bH6abuVLnihaCoL 
+agent B FhsPtwS6VFE2j3gQopt43ffqmqM6biXLD69hL9zm9o4B 
+market Gy3mNku1conc2yKwbBSyxBKLM1AmZMU56a1MyRSuaeLb
+OK    fund owner + agents with devnet SOL
+      https://explorer.solana.com/tx/2CkQABzVVi6ZZmZbdKr2Z1Crbf3Dg4M3RSxGGzxsbWBtPu5UaHXszEB5io8kntctSmUnnmGP4HWa2UzU5VGAyX5v?cluster=devnet
+OK    owner sets daily cap 0.0500 SOL for agent J3p9aW
+      https://explorer.solana.com/tx/3QutmEGyJ8ZikKN9MJR3o6tLcfcVw1ZRcpY5jpkBVWAcHEJvZRj2VRpCeGZSPskSkTqcee5obNcoKpHeTRvm9Aos?cluster=devnet
+OK    owner sets daily cap 0.0500 SOL for agent FhsPtw
+      https://explorer.solana.com/tx/5XqwSVA9zdKA37uYYUdoNJHhDbF7Ezk25db6DWZorSuDq6Aiod8jmwNGkdZujmgPGfvRWG93g4sKYmWU1qNR1pfq?cluster=devnet
+OK    create market
+      https://explorer.solana.com/tx/3xbyAgwpavLYSCSQ8JoQsJyZyBpMuE4mvqexKTkpkb34ND8ony91MuoVk5VwYzhhx8xW618zaNtWYRFsHHBdjhZP?cluster=devnet
+OK    agent A bets 0.03 SOL on YES (cap 0.05)
+      https://explorer.solana.com/tx/HLZP6fuZQwqyWGzbaEffkSzVSNkJ7VwCFjtdCmNF9pQVU8wJLoeehNA2RByCqXnJiJcP5MDAzE1T3XNV18dc8E7?cluster=devnet
+REJECTED agent A bets another 0.03 SOL (0.06 > cap 0.05): on-chain error 6 (CapExceeded)
+OK    agent A bets 0.02 SOL more (total 0.05 = cap)
+      https://explorer.solana.com/tx/62TaQP2MYvK5ePa1YT5Pqesvifx641GF8gqBi1gntQz6TGutToL3ehpySBB8GjvgwKFBoocjWYdkDB3K95Qe3QkC?cluster=devnet
+OK    agent B bets 0.04 SOL on NO
+      https://explorer.solana.com/tx/5F9Y2pfHVHAJm9iZS5unKTNwXNJ1WhL7bzRuePHj2hWCugx79PuTCzV7KiAmJmQUWcB9NQvJDKEJQhMjwiaiycc5?cluster=devnet
+OK    owner revokes agent B
+      https://explorer.solana.com/tx/3MVmEg1HZisXNDsthG3xMaDgDatCTgUtkiCNazNmFunR2Pfa39FfZVBnXirY4JBb5kiUzwrigKqX1P8Dm4D1gmVb?cluster=devnet
+REJECTED revoked agent B bets 0.001 SOL: on-chain error 5 (GuardRevoked)
+REJECTED resolve before the market closes: on-chain error 8 (MarketOpen)
+waiting 42s for close...
+OK    resolver resolves market: YES
+      https://explorer.solana.com/tx/5J1WzyhANQ8PEt9updBvZ7hgmbKMvQoSTuFZYs3EYFbtFjz5ksyAKfb7tqVqBQRoTfCojP5iPyVCojRWMwLtYF3m?cluster=devnet
+OK    agent A claims
+      https://explorer.solana.com/tx/reF4nEYeWzQFHEEwdNhrNden8PNyB8WP4KBXrieTi7FuZreMXdfcH6B3kjogM7LPvGuBtbospErbYu1TLMLS1HG?cluster=devnet
+agent A balance change on claim: +0.0900 SOL (staked 0.0500, pool 0.0900, only YES side wins)
+REJECTED agent A claims twice: on-chain error 11 (AlreadyClaimed)
